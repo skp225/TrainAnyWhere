@@ -1,0 +1,376 @@
+{
+  "exercises": [
+    {
+      "name": "Bodyweight Squats",
+      "equipment": ["none"],
+      "space": ["very small", "small", "medium", "large"],
+      "landscape": ["indoors", "outdoors", "park", "backyard", "beach"],
+      "goals": ["fat loss", "toning", "full body fitness"],
+      "styles": ["strength training", "circuit training", "low-impact workout"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Push-ups",
+      "equipment": ["none"],
+      "space": ["small", "medium", "large"],
+      "landscape": ["indoors", "outdoors", "park", "backyard", "beach"],
+      "goals": ["muscle gain", "toning", "full body fitness"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate", "advanced"],
+      "category": "upper body"
+    },
+    {
+      "name": "Mountain Climbers",
+      "equipment": ["none"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "endurance", "full body fitness"],
+      "styles": ["cardio", "circuit training", "hiit"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "cardio"
+    },
+    {
+      "name": "Jumping Jacks",
+      "equipment": ["none"],
+      "space": ["small", "medium", "large"],
+      "landscape": ["indoors", "outdoors", "park", "backyard", "beach"],
+      "goals": ["fat loss", "endurance"],
+      "styles": ["cardio", "dance workout", "hiit"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "cardio"
+    },
+    {
+      "name": "Wall Sit",
+      "equipment": ["none"],
+      "space": ["very small", "small"],
+      "landscape": ["indoors"],
+      "goals": ["toning", "full body fitness"],
+      "styles": ["low-impact workout", "strength training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Marching in Place",
+      "equipment": ["none"],
+      "space": ["very small", "small"],
+      "landscape": ["indoors"],
+      "goals": ["fat loss", "stress relief", "endurance"],
+      "styles": ["low-impact workout", "cardio"],
+      "difficulty": ["beginner"],
+      "category": "cardio"
+    },
+    {
+      "name": "Glute Bridges",
+      "equipment": ["none", "yoga mat"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["toning", "mobility", "full body fitness"],
+      "styles": ["strength training", "mobility flow", "stretching"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Plank",
+      "equipment": ["none", "yoga mat"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors", "park", "beach"],
+      "goals": ["muscle gain", "toning", "full body fitness"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate", "advanced"],
+      "category": "core"
+    },
+    {
+      "name": "Bird Dog",
+      "equipment": ["none", "yoga mat"],
+      "space": ["very small", "small"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["mobility", "stress relief", "flexibility"],
+      "styles": ["mobility flow", "stretching", "low-impact workout"],
+      "difficulty": ["beginner"],
+      "category": "mobility"
+    },
+    {
+      "name": "Dead Bug",
+      "equipment": ["none", "yoga mat"],
+      "space": ["very small", "small"],
+      "landscape": ["indoors"],
+      "goals": ["mobility", "toning", "stress relief"],
+      "styles": ["mobility flow", "low-impact workout"],
+      "difficulty": ["beginner"],
+      "category": "core"
+    },
+    {
+      "name": "Dumbbell Shoulder Press",
+      "equipment": ["dumbbells"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors", "gym"],
+      "goals": ["muscle gain", "toning"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "upper body"
+    },
+    {
+      "name": "Dumbbell Rows",
+      "equipment": ["dumbbells"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors", "gym"],
+      "goals": ["muscle gain", "toning"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "upper body"
+    },
+    {
+      "name": "Dumbbell Lunges",
+      "equipment": ["dumbbells"],
+      "space": ["medium", "large"],
+      "landscape": ["indoors", "outdoors", "park", "gym"],
+      "goals": ["muscle gain", "fat loss", "toning"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Kettlebell Swings",
+      "equipment": ["kettlebell"],
+      "space": ["small", "medium", "large"],
+      "landscape": ["indoors", "outdoors", "gym", "backyard"],
+      "goals": ["fat loss", "endurance", "full body fitness"],
+      "styles": ["strength training", "circuit training", "hiit"],
+      "difficulty": ["intermediate", "advanced"],
+      "category": "full body"
+    },
+    {
+      "name": "Goblet Squats",
+      "equipment": ["kettlebell"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors", "gym"],
+      "goals": ["muscle gain", "toning", "full body fitness"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Kettlebell Deadlifts",
+      "equipment": ["kettlebell"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors", "gym"],
+      "goals": ["muscle gain", "toning"],
+      "styles": ["strength training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Band Rows",
+      "equipment": ["resistance bands"],
+      "space": ["very small", "small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["muscle gain", "toning"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "upper body"
+    },
+    {
+      "name": "Band Squats",
+      "equipment": ["resistance bands"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["toning", "muscle gain", "full body fitness"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Band Pull-Aparts",
+      "equipment": ["resistance bands"],
+      "space": ["very small", "small"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["toning", "mobility"],
+      "styles": ["strength training", "mobility flow"],
+      "difficulty": ["beginner"],
+      "category": "upper body"
+    },
+    {
+      "name": "Band Chest Press",
+      "equipment": ["resistance bands"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["muscle gain", "toning"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "upper body"
+    },
+    {
+      "name": "Band Lateral Walks",
+      "equipment": ["resistance bands"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["toning", "mobility"],
+      "styles": ["strength training", "mobility flow"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Step Touch",
+      "equipment": ["none"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "stress relief", "endurance"],
+      "styles": ["dance workout", "cardio", "low-impact workout"],
+      "difficulty": ["beginner"],
+      "category": "cardio"
+    },
+    {
+      "name": "Grapevine Steps",
+      "equipment": ["none"],
+      "space": ["medium", "large"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "stress relief", "endurance"],
+      "styles": ["dance workout", "cardio"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "cardio"
+    },
+    {
+      "name": "Knee Lifts",
+      "equipment": ["none"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "stress relief", "endurance"],
+      "styles": ["dance workout", "low-impact workout", "cardio"],
+      "difficulty": ["beginner"],
+      "category": "cardio"
+    },
+    {
+      "name": "Jab-Cross Punches",
+      "equipment": ["none"],
+      "space": ["small", "medium", "large"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "endurance", "stress relief"],
+      "styles": ["tae bo", "cardio", "hiit"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "cardio"
+    },
+    {
+      "name": "Front Kicks",
+      "equipment": ["none"],
+      "space": ["medium", "large"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "endurance", "full body fitness"],
+      "styles": ["tae bo", "cardio"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Squat and Punch",
+      "equipment": ["none"],
+      "space": ["medium", "large"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "endurance", "toning"],
+      "styles": ["tae bo", "circuit training", "hiit"],
+      "difficulty": ["intermediate"],
+      "category": "full body"
+    },
+    {
+      "name": "Walking Lunges",
+      "equipment": ["none"],
+      "space": ["medium", "large"],
+      "landscape": ["outdoors", "park", "beach", "backyard"],
+      "goals": ["fat loss", "toning", "full body fitness"],
+      "styles": ["beach workout", "circuit training", "strength training"],
+      "difficulty": ["beginner", "intermediate"],
+      "category": "lower body"
+    },
+    {
+      "name": "Sand Sprints",
+      "equipment": ["none"],
+      "space": ["large"],
+      "landscape": ["beach"],
+      "goals": ["fat loss", "endurance"],
+      "styles": ["beach workout", "cardio", "hiit"],
+      "difficulty": ["intermediate", "advanced"],
+      "category": "cardio"
+    },
+    {
+      "name": "Stretch Flow",
+      "equipment": ["none", "yoga mat"],
+      "space": ["very small", "small", "medium"],
+      "landscape": ["indoors", "outdoors", "park", "beach"],
+      "goals": ["flexibility", "mobility", "stress relief"],
+      "styles": ["stretching", "mobility flow", "low-impact workout"],
+      "difficulty": ["beginner", "intermediate", "advanced"],
+      "category": "mobility"
+    }
+  ],
+  "sessions": [
+    {
+      "title": "Apartment Low-Impact Cardio",
+      "equipment": ["none"],
+      "space": ["very small", "small"],
+      "landscape": ["indoors"],
+      "goals": ["fat loss", "stress relief", "endurance"],
+      "styles": ["low-impact workout", "cardio"],
+      "difficulty": ["beginner"],
+      "sample_moves": ["marching in place", "step touch", "knee lifts", "wall sit", "glute bridges"]
+    },
+    {
+      "title": "Dance Cardio Mood Booster",
+      "equipment": ["none"],
+      "space": ["small", "medium", "large"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "stress relief", "endurance"],
+      "styles": ["dance workout", "cardio"],
+      "difficulty": ["beginner", "intermediate"],
+      "sample_moves": ["step touch", "grapevine steps", "knee lifts", "arm reaches", "dance march"]
+    },
+    {
+      "title": "Tae Bo Inspired Cardio Blast",
+      "equipment": ["none"],
+      "space": ["medium", "large"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["fat loss", "endurance", "stress relief"],
+      "styles": ["tae bo", "cardio"],
+      "difficulty": ["beginner", "intermediate"],
+      "sample_moves": ["jab-cross punches", "front kicks", "side steps", "squat and punch", "high knee march"]
+    },
+    {
+      "title": "Beach Cardio Burn",
+      "equipment": ["none"],
+      "space": ["medium", "large"],
+      "landscape": ["beach", "outdoors"],
+      "goals": ["fat loss", "endurance"],
+      "styles": ["beach workout", "cardio"],
+      "difficulty": ["beginner", "intermediate"],
+      "sample_moves": ["sand sprints", "walking lunges", "jump squats", "plank holds", "high knees"]
+    },
+    {
+      "title": "Resistance Band Full Body Circuit",
+      "equipment": ["resistance bands"],
+      "space": ["small", "medium"],
+      "landscape": ["indoors", "outdoors"],
+      "goals": ["toning", "muscle gain", "full body fitness"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["beginner", "intermediate"],
+      "sample_moves": ["band squats", "band rows", "band chest press", "band lateral walks", "band pull-aparts"]
+    },
+    {
+      "title": "Kettlebell Strength Circuit",
+      "equipment": ["kettlebell"],
+      "space": ["small", "medium", "large"],
+      "landscape": ["indoors", "outdoors", "gym"],
+      "goals": ["muscle gain", "fat loss", "full body fitness"],
+      "styles": ["strength training", "circuit training"],
+      "difficulty": ["intermediate", "advanced"],
+      "sample_moves": ["kettlebell swings", "goblet squats", "kettlebell deadlifts", "overhead press", "russian twists"]
+    },
+    {
+      "title": "Mobility and Recovery Flow",
+      "equipment": ["none", "yoga mat"],
+      "space": ["very small", "small", "medium"],
+      "landscape": ["indoors", "outdoors", "park", "beach"],
+      "goals": ["mobility", "flexibility", "stress relief"],
+      "styles": ["mobility flow", "stretching", "low-impact workout"],
+      "difficulty": ["beginner", "intermediate", "advanced"],
+      "sample_moves": ["stretch flow", "bird dog", "dead bug", "glute bridges", "deep breathing"]
+    }
+  ]
+}
